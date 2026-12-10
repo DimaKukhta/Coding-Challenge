@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/knip/schema-jsonc.json",
+  "entry": [
+    "backend/src/main.ts",
+    "backend/src/accounts/create-account.ts",
+    "backend/src/database/data-source.ts",
+    // TypeORM loads migrations from a glob at runtime.
+    "backend/src/database/migrations/**/*.ts",
+    "backend/test/**/*.test.ts",
+    "frontend/src/main.tsx",
+  ],
+  "project": ["backend/**/*.ts", "frontend/**/*.{ts,tsx,mts,mjs}", "e2e/**/*.ts"],
+  "ignoreBinaries": ["caddy"],
+  "vite": { "config": "frontend/vite.config.mts" },
+  "vitest": { "entry": "frontend/src/**/*.test.{ts,tsx}" },
+  "playwright": { "config": "playwright.config.ts" },
+  "eslint": { "config": "frontend/eslint.config.mjs" },
+}

@@ -1,0 +1,7 @@
+/node_modules/
+/dist/
+/.env
+/.receipts/
+/frontend/dist/
+/playwright-report/
+/test-results/

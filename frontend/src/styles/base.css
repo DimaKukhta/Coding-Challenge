@@ -1,0 +1,112 @@
+:root {
+  font-family:
+    'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  color: #172a26;
+  background: #f3f6f4;
+  line-height: 1.5;
+  --canvas: #f3f6f4;
+  --surface: #fff;
+  --surface-subtle: #f6f8f7;
+  --text: #172a26;
+  --muted: #4a6058;
+  --accent: #145844;
+  --accent-hover: #0c4031;
+  --accent-soft: #e3f2ea;
+  --border: #d7e1dc;
+  --control-border: #778e83;
+  --focus: #146b51;
+  --danger: #942d35;
+  --danger-soft: #fff0ef;
+  --space: 1rem;
+  --radius: 0.625rem;
+  --panel-radius: 1rem;
+  --shadow: 0 2px 6px #153d2e0a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+h1,
+h2,
+h3,
+p,
+dl,
+dd {
+  margin: 0;
+}
+h1 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+h2 {
+  font-size: 1.25rem;
+  letter-spacing: -0.025em;
+  line-height: 1.3;
+}
+h3 {
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+a:hover {
+  color: var(--accent-hover);
+}
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 2.75rem;
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  padding: 0.55rem 0.75rem;
+}
+textarea {
+  min-height: 5.5rem;
+  resize: vertical;
+}
+input[type='file'] {
+  font-size: 0.875rem;
+  padding: 0.35rem;
+}
+input::file-selector-button {
+  background: var(--accent-soft);
+  border: 0;
+  border-radius: 0.35rem;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 650;
+  margin-inline-end: 0.5rem;
+  padding: 0.35rem 0.55rem;
+}
+[aria-invalid='true'] {
+  border-color: var(--danger);
+}
+:where(input, select, textarea):disabled {
+  background: var(--surface-subtle);
+  color: var(--muted);
+}

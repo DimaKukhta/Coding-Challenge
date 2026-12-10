@@ -1,0 +1,59 @@
+.history ol {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding-inline-start: 1.5rem;
+}
+.history li {
+  padding-inline-start: 0.3rem;
+}
+.history li::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+.history li + li {
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border);
+}
+.history li > p:first-child {
+  font-weight: 650;
+}
+.history dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  margin-top: 0.6rem;
+  gap: 0.35rem 0.75rem;
+  grid-template-areas: 'before after' 'beforeValue afterValue';
+}
+.history dt:first-child {
+  grid-area: before;
+}
+.history dd:nth-child(2) {
+  grid-area: beforeValue;
+}
+.history dt:nth-child(3) {
+  grid-area: after;
+}
+.history dd:last-child {
+  grid-area: afterValue;
+}
+.history dt {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+.history pre {
+  height: 100%;
+  margin: 0;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius);
+  background: var(--surface-subtle);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 40rem) {
+  .history dl {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'before' 'beforeValue' 'after' 'afterValue';
+  }
+}

@@ -1,0 +1,14 @@
+.error,
+.status {
+  border-radius: var(--radius);
+  padding: 0.65rem 0.85rem;
+  font-size: 0.875rem;
+}
+.error {
+  color: var(--danger);
+  background: var(--danger-soft);
+}
+.status {
+  color: var(--accent);
+  background: var(--accent-soft);
+}

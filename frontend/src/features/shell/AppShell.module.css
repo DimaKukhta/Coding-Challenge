@@ -1,0 +1,41 @@
+.header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+.bar,
+.shell {
+  max-width: 78rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+}
+.bar {
+  min-height: 4.5rem;
+  padding-block: 0.65rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text);
+  font-size: 1.05rem;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+  text-decoration: none;
+}
+.brand::before {
+  content: '';
+  flex: 0 0 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.5rem;
+  background:
+    linear-gradient(135deg, transparent 46%, #b8e4cd 47% 54%, transparent 55%) center / 56% 56%
+      no-repeat,
+    var(--accent);
+}
+.shell {
+  padding-block: clamp(1.25rem, 4vw, 3.25rem) 4rem;
+}

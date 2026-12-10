@@ -1,0 +1,31 @@
+.form {
+  display: grid;
+  width: min(100%, 42rem);
+  min-width: 0;
+  gap: 0.75rem;
+}
+.comments {
+  list-style: none;
+  display: grid;
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+}
+.comments li {
+  display: grid;
+  gap: 0.65rem;
+  padding: 0.85rem;
+  background: var(--surface-subtle);
+  border-radius: var(--radius);
+}
+.message {
+  white-space: pre-wrap;
+}
+.archive summary {
+  color: var(--accent);
+  font-weight: 650;
+  cursor: pointer;
+}
+.archive ul {
+  margin-top: 1rem;
+}

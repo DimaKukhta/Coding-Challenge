@@ -1,0 +1,21 @@
+https://{$TRAVEL_WEB_HOST} {
+	header Strict-Transport-Security "max-age=31536000"
+
+	@api path /api /api/*
+	handle @api {
+		reverse_proxy 127.0.0.1:{$TRAVEL_API_PORT:3000} {
+			header_up -Forwarded
+		}
+	}
+
+	handle {
+		root * "{$TRAVEL_WEB_ROOT}"
+		header {
+			Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+			Referrer-Policy "no-referrer"
+			X-Content-Type-Options "nosniff"
+		}
+		try_files {path} /index.html
+		file_server
+	}
+}

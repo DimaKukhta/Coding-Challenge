@@ -1,0 +1,15 @@
+.form {
+  display: grid;
+  gap: 1.15rem;
+  max-width: 28rem;
+  margin: clamp(0.5rem, 8vh, 5rem) auto 0;
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--panel-radius);
+  box-shadow: var(--shadow);
+}
+.form h1 {
+  margin-bottom: 0.35rem;
+}
